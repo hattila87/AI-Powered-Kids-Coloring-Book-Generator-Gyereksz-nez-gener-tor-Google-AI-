@@ -1,0 +1,5 @@
+{
+  "name": "AI Színező Generátor",
+  "description": "Generáljon és szerkesszen nyomtatható színező oldalakat gyerekeknek mesterséges intelligencia segítségével. Adjon meg egy témát, készítsen egy egyedi színezőt, majd szerkessze szöveges utasításokkal.",
+  "requestFramePermissions": []
+}
